@@ -13,7 +13,8 @@ const PORT = process.env.PORT || 5000;
 app.use(cors({
   origin: [
     'http://localhost:5173',
-    'https://*.vercel.app'  // Vercel 도메인 허용 (배포 후 실제 URL로 변경 가능)
+    'https://vibe-coding-shopping-mall-demo-nine.vercel.app',
+    'https://vibe-coding-shopping-mall-demo-7bsdlbu0r.vercel.app'
   ],
   credentials: true
 }));
