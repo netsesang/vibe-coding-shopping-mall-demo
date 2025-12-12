@@ -1,0 +1,363 @@
+.order-success-container {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    /* Light grey background */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.success-content.new-design {
+    max-width: 700px;
+    width: 100%;
+    background-color: transparent;
+}
+
+.section-container {
+    background-color: white;
+    padding: 24px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.section-header h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Order Info Grid */
+.order-info-grid {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.info-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-col.text-right {
+    text-align: right;
+}
+
+.info-col .label {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 4px;
+}
+
+.info-col .value {
+    font-size: 0.95rem;
+    color: #333;
+}
+
+.info-col .value.strong {
+    font-weight: 700;
+}
+
+.section-subheader {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #555;
+}
+
+/* Product List */
+.product-item {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.product-thumb {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 8px;
+    background-color: #f0f0f0;
+}
+
+.product-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.product-name {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #333;
+}
+
+.product-qty {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 4px;
+}
+
+.product-price {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.order-total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #eee;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.total-amount {
+    color: #e03131;
+    /* Red color for price matching image */
+    font-size: 1.3rem;
+}
+
+/* Shipping Info Box */
+.shipping-info-box {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.shipping-row {
+    display: flex;
+    gap: 16px;
+}
+
+.shipping-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #e7f5ff;
+    color: #228be6;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+}
+
+.shipping-content {
+    flex: 1;
+}
+
+.shipping-content strong {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+.shipping-content p {
+    font-size: 0.95rem;
+    color: #333;
+    line-height: 1.5;
+}
+
+.shipping-content.no-icon {
+    padding-left: 0;
+}
+
+.highlight-text {
+    color: #228be6;
+    font-weight: 600;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 16px 0;
+}
+
+/* Next Steps */
+.next-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.step-item {
+    display: flex;
+    gap: 16px;
+}
+
+.step-circle {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: #40c057;
+    /* Green for current steps */
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+.step-text strong {
+    display: block;
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+    color: #333;
+}
+
+.step-text p {
+    font-size: 0.85rem;
+    color: #777;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Step connector line (simplified) */
+/*
+.step-item:not(:last-child) .step-circle::after {
+    content: '';
+    position: absolute;
+    width: 2px;
+    height: 100%;
+    background-color: #eee;
+    ... complex positioning skipped for simplicity
+}
+*/
+
+/* Buttons */
+.action-buttons {
+    display: flex;
+    flex-direction: row;
+    /* Force row layout */
+    gap: 12px;
+    margin-bottom: 40px;
+    justify-content: center;
+    /* Center the group */
+}
+
+.btn {
+    flex: 1;
+    /* Both take equal width */
+    padding: 16px 0;
+    text-align: center;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.2s;
+    /* max-width removed to ensure they fill the row side-by-side if needed, 
+       or keep a larger max-width if we want them contained but side-by-side */
+    max-width: 48%;
+    /* Ensure they fit side by side with gap */
+}
+
+.btn-black {
+    background-color: #000;
+    color: white;
+}
+
+.btn-black:hover {
+    background-color: #333;
+}
+
+.btn-white {
+    background-color: white;
+    color: #333;
+    border: 1px solid #ccc;
+}
+
+.btn-white:hover {
+    background-color: #f1f1f1;
+}
+
+@media (max-width: 400px) {
+
+    /* Only stack on very small screens */
+    .action-buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        max-width: 100%;
+    }
+}
+
+/* Contact Info Footer */
+.contact-info-footer {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #eee;
+    padding-top: 30px;
+}
+
+.contact-info-footer h3 {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.contact-methods {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.contact-method {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-method .icon {
+    font-size: 1.5rem;
+}
+
+.contact-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.contact-text .label {
+    font-size: 0.75rem;
+    color: #999;
+}
+
+.contact-text .value {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #333;
+}
+
+@media (max-width: 600px) {
+    .action-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .contact-methods {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

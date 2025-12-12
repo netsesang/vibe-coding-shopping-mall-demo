@@ -1,0 +1,15 @@
+{
+    "name": "shopping-mall-demo",
+    "version": "1.0.0",
+    "description": "Root package to run client and server concurrently",
+    "scripts": {
+        "start": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+        "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+        "install-all": "npm install && npm install --prefix server && npm install --prefix client"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "concurrently": "^9.1.0"
+    }
+}
